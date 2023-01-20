@@ -1,0 +1,1 @@
+You can download Tizen studio from https://developer.tizen.org/development/tizen-studio/download
